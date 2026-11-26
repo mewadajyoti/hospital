@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Multi-Speciality Hospital | Center of Medical Excellence</title>
+  <meta name="description" content="Aurelia Multi-Speciality Hospital provides world-class healthcare, advanced surgical specialties, 24/7 trauma & emergency care, and renowned medical practitioners.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Announcement / Emergency Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-item emergency-hotline">
+        <i data-lucide="phone-call" class="icon-sm pulse"></i>
+        <span>24/7 Trauma & Emergency Hotline: <strong>+1 (800) 555-0199</strong></span>
+      </div>
+      <div class="top-bar-links">
+        <span class="badge badge-accent"><i data-lucide="shield-check" class="icon-xs"></i> JCI & NABH Accredited</span>
+        <span class="top-bar-divider">|</span>
+        <a href="#contact" class="top-bar-link"><i data-lucide="map-pin" class="icon-xs"></i> 742 Evergreen Medical Blvd</a>
+        <span class="top-bar-divider">|</span>
+        <a href="#appointment" class="top-bar-link highlight">Patient Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Site Header -->
+  <header id="siteHeader" class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="brand-logo">
+        <div class="brand-symbol">
+          <i data-lucide="cross" class="brand-icon"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">AURELIA</span>
+          <span class="brand-subtitle">Multi-Speciality Hospital</span>
+        </div>
+      </a>
+
+      <!-- Desktop & Mobile Navigation -->
+      <nav id="mainNav" class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#departments" class="nav-link">Specialties</a></li>
+          <li class="nav-item"><a href="#doctors" class="nav-link">Our Doctors</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About Aurelia</a></li>
+          <li class="nav-item"><a href="#patient-guide" class="nav-link">Patient Guide</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-cta-wrapper">
+          <a href="#appointment" class="btn btn-primary btn-sm mobile-book-btn">Book Appointment</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#appointment" class="btn btn-primary header-appointment-btn">
+          <i data-lucide="calendar" class="icon-sm"></i>
+          <span>Book Consultation</span>
+        </a>
+        <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-content fade-up">
+            <div class="trust-badge">
+              <i data-lucide="award" class="icon-sm"></i>
+              <span>Ranked #1 Multi-Speciality Medical Center</span>
+            </div>
+            <h1 class="hero-title">
+              Compassionate Care Powered by <span class="text-gradient">Medical Innovation</span>
+            </h1>
+            <p class="hero-description">
+              At Aurelia Multi-Speciality Hospital, we bring together internationally renowned clinicians, state-of-the-art robotic surgical suites, and 24/7 critical trauma care to provide individualized clinical excellence.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#appointment" class="btn btn-primary btn-lg shadow-teal">
+                <i data-lucide="calendar-check" class="icon-md"></i>
+                <span>Schedule Appointment</span>
+              </a>
+              <a href="#doctors" class="btn btn-secondary btn-lg">
+                <i data-lucide="search" class="icon-md"></i>
+                <span>Find a Doctor</span>
+              </a>
+            </div>
+
+            <!-- Fast stats counter -->
+            <div class="hero-stats-row">
+              <div class="stat-item">
+                <span class="stat-number">45+</span>
+                <span class="stat-label">Specialist Depts</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">120+</span>
+                <span class="stat-label">Senior Clinicians</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">99.4%</span>
+                <span class="stat-label">Patient Recovery Rate</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Trauma & ICU Support</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card-panel fade-up">
+            <div class="quick-triage-card">
+              <div class="triage-card-header">
+                <div class="triage-icon-wrap">
+                  <i data-lucide="activity" class="icon-md"></i>
+                </div>
+                <div>
+                  <h3>Direct Patient Access</h3>
+                  <p class="subtext">Immediate care navigation & OPD booking</p>
+                </div>
+              </div>
+              <ul class="triage-features">
+                <li>
+                  <i data-lucide="check-circle-2" class="icon-sm text-teal"></i>
+                  <span>Zero-wait rapid emergency triage & ICU intake</span>
+                </li>
+                <li>
+                  <i data-lucide="check-circle-2" class="icon-sm text-teal"></i>
+                  <span>Same-day advanced 3T MRI & Dual-Source CT</span>
+                </li>
+                <li>
+                  <i data-lucide="check-circle-2" class="icon-sm text-teal"></i>
+                  <span>Direct cashless billing across 80+ health insurers</span>
+                </li>
+                <li>
+                  <i data-lucide="check-circle-2" class="icon-sm text-teal"></i>
+                  <span>Tele-consultations with global specialty boards</span>
+                </li>
+              </ul>
+              <div class="triage-emergency-alert">
+                <div class="alert-icon-ring">
+                  <i data-lucide="ambulance" class="icon-sm"></i>
+                </div>
+                <div>
+                  <span class="alert-title">Emergency Ambulance Dispatch</span>
+                  <span class="alert-phone">+1 (800) 555-0199</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medical Departments Section -->
+    <section id="departments" class="departments-section">
+      <div class="container">
+        <div class="section-header text-center fade-up">
+          <span class="section-tag">Clinical Centers of Excellence</span>
+          <h2 class="section-title">Specialized Medical Departments</h2>
+          <p class="section-subtitle">
+            Multidisciplinary medical teams equipped with precision diagnostic tech and world-class inpatient care.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="department-filters-wrapper fade-up">
+          <div class="department-filters" role="tablist" aria-label="Department Categories">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              <i data-lucide="layers" class="icon-xs"></i>
+              <span>All Specialties</span>
+            </button>
+            <button class="filter-btn" data-filter="cardiology" role="tab" aria-selected="false">
+              <i data-lucide="heart" class="icon-xs"></i>
+              <span>Cardiology & Vascular</span>
+            </button>
+            <button class="filter-btn" data-filter="neurology" role="tab" aria-selected="false">
+              <i data-lucide="brain" class="icon-xs"></i>
+              <span>Neurology & Spine</span>
+            </button>
+            <button class="filter-btn" data-filter="orthopedics" role="tab" aria-selected="false">
+              <i data-lucide="bone" class="icon-xs"></i>
+              <span>Orthopedics & Joint</span>
+            </button>
+            <button class="filter-btn" data-filter="oncology" role="tab" aria-selected="false">
+              <i data-lucide="dna" class="icon-xs"></i>
+              <span>Oncology & Tumor Board</span>
+            </button>
+            <button class="filter-btn" data-filter="pediatrics" role="tab" aria-selected="false">
+              <i data-lucide="baby" class="icon-xs"></i>
+              <span>Pediatrics & NICU</span>
+            </button>
+            <button class="filter-btn" data-filter="emergency" role="tab" aria-selected="false">
+              <i data-lucide="siren" class="icon-xs"></i>
+              <span>Emergency & Trauma</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Department Cards Grid -->
+        <div class="dept-grid">
+          <!-- Cardiology -->
+          <article class="dept-card" data-category="cardiology">
+            <div class="dept-badge"><i data-lucide="heart-pulse"></i> Cardiology</div>
+            <div class="dept-icon-holder">
+              <i data-lucide="heart" class="dept-main-icon"></i>
+            </div>
+            <h3 class="dept-title">Cardiology & Vascular Surgery</h3>
+            <p class="dept-desc">
+              Comprehensive cardiac care ranging from complex non-invasive diagnostics to minimally invasive transcatheter aortic valve replacements (TAVR) and bypass surgeries.
+            </p>
+            <ul class="dept-feature-list">
+              <li><i data-lucide="check" class="icon-xs"></i> Biplane Cath Labs with IVUS</li>
+              <li><i data-lucide="check" class="icon-xs"></i> 24/7 Primary Angioplasty (Door-to-Balloon < 45m)</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Heart Failure & ECMO Program</li>
+            </ul>
+            <div class="dept-footer">
+              <a href="#doctors" class="dept-link" data-dept-select="Cardiology">
+                <span>View Cardiologists</span>
+                <i data-lucide="arrow-right" class="icon-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Neurology -->
+          <article class="dept-card" data-category="neurology">
+            <div class="dept-badge"><i data-lucide="activity"></i> Neurology</div>
+            <div class="dept-icon-holder">
+              <i data-lucide="brain" class="dept-main-icon"></i>
+            </div>
+            <h3 class="dept-title">Neurology & Neurosurgery</h3>
+            <p class="dept-desc">
+              Advanced neurovascular treatment, intraoperative neuro-navigation, stroke intervention protocols, and cutting-edge brain & spine tumor micro-surgeries.
+            </p>
+            <ul class="dept-feature-list">
+              <li><i data-lucide="check" class="icon-xs"></i> Rapid Stroke Thrombectomy Unit</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Intraoperative MRI & Stealth Navigation</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Deep Brain Stimulation (DBS) for Parkinson's</li>
+            </ul>
+            <div class="dept-footer">
+              <a href="#doctors" class="dept-link" data-dept-select="Neurology">
+                <span>View Neurologists</span>
+                <i data-lucide="arrow-right" class="icon-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Orthopedics -->
+          <article class="dept-card" data-category="orthopedics">
+            <div class="dept-badge"><i data-lucide="shield"></i> Orthopedics</div>
+            <div class="dept-icon-holder">
+              <i data-lucide="bone" class="dept-main-icon"></i>
+            </div>
+            <h3 class="dept-title">Orthopedics & Joint Replacement</h3>
+            <p class="dept-desc">
+              Pioneering robotic-assisted knee and hip arthroplasty, sports ligament reconstructions, complex pelvic fractures, and dedicated sports medicine rehab suites.
+            </p>
+            <ul class="dept-feature-list">
+              <li><i data-lucide="check" class="icon-xs"></i> Robotic Mako-Assisted Total Joint Systems</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Arthroscopic ACL/PCL Sports Repair</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Day-Care Minimally Invasive Spine Procedures</li>
+            </ul>
+            <div class="dept-footer">
+              <a href="#doctors" class="dept-link" data-dept-select="Orthopedics">
+                <span>View Orthopedists</span>
+                <i data-lucide="arrow-right" class="icon-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Oncology -->
+          <article class="dept-card" data-category="oncology">
+            <div class="dept-badge"><i data-lucide="sparkles"></i> Oncology</div>
+            <div class="dept-icon-holder">
+              <i data-lucide="dna" class="dept-main-icon"></i>
+            </div>
+            <h3 class="dept-title">Comprehensive Oncology Center</h3>
+            <p class="dept-desc">
+              Integrative precision cancer treatment combining medical oncology, stereotactic radiation therapy (SBRT), surgical resections, and targeted immunotherapies.
+            </p>
+            <ul class="dept-feature-list">
+              <li><i data-lucide="check" class="icon-xs"></i> TrueBeam Radiotherapy & Proton Referral</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Molecular Genomic Tumor Profiling</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Day-Care Infusion Suite with Scalp Cooling</li>
+            </ul>
+            <div class="dept-footer">
+              <a href="#doctors" class="dept-link" data-dept-select="Oncology">
+                <span>View Oncologists</span>
+                <i data-lucide="arrow-right" class="icon-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Pediatrics -->
+          <article class="dept-card" data-category="pediatrics">
+            <div class="dept-badge"><i data-lucide="smile"></i> Pediatrics</div>
+            <div class="dept-icon-holder">
+              <i data-lucide="baby" class="dept-main-icon"></i>
+            </div>
+            <h3 class="dept-title">Pediatrics & Neonatal ICU</h3>
+            <p class="dept-desc">
+              Caring for our youngest patients from extreme premature neonatal intensive care (Level IV NICU) through childhood illnesses, pediatric surgery, and developmental care.
+            </p>
+            <ul class="dept-feature-list">
+              <li><i data-lucide="check" class="icon-xs"></i> Level-IV Advanced Neonatal Intensive Care</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Pediatric Cardiology & Congenital Care</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Child-Friendly Specialized Inpatient Rooms</li>
+            </ul>
+            <div class="dept-footer">
+              <a href="#doctors" class="dept-link" data-dept-select="Pediatrics">
+                <span>View Pediatricians</span>
+                <i data-lucide="arrow-right" class="icon-xs"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Emergency Care -->
+          <article class="dept-card" data-category="emergency">
+            <div class="dept-badge"><i data-lucide="zap"></i> Emergency</div>
+            <div class="dept-icon-holder">
+              <i data-lucide="siren" class="dept-main-icon"></i>
+            </div>
+            <h3 class="dept-title">Trauma & Critical Care</h3>
+            <p class="dept-desc">
+              Level 1 trauma capability with dedicated red-zone resuscitation bays, immediate surgical teams on standby 24/7, and mobile intensive care ambulances.
+            </p>
+            <ul class="dept-feature-list">
+              <li><i data-lucide="check" class="icon-xs"></i> Zero-Wait Resuscitation & Polytrauma Team</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Bedside Ultrasound, Blood Gas & Point-of-Care Lab</li>
+              <li><i data-lucide="check" class="icon-xs"></i> Dedicated Negative Pressure Isolation Units</li>
+            </ul>
+            <div class="dept-footer">
+              <a href="#doctors" class="dept-link" data-dept-select="Emergency Care">
+                <span>View Emergency Specialists</span>
+                <i data-lucide="arrow-right" class="icon-xs"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors Directory & Live Search Section -->
+    <section id="doctors" class="doctors-section">
+      <div class="container">
+        <div class="section-header text-center fade-up">
+          <span class="section-tag">Distinguished Faculty</span>
+          <h2 class="section-title">Meet Our Medical Specialists</h2>
+          <p class="section-subtitle">
+            Board-certified consultants, clinical researchers, and department chairs dedicated to superior patient outcomes.
+          </p>
+        </div>
+
+        <!-- Doctor Directory Controls -->
+        <div class="doctor-filter-bar fade-up">
+          <div class="search-input-wrapper">
+            <i data-lucide="search" class="search-icon"></i>
+            <input 
+              type="text" 
+              id="doctorSearchInput" 
+              class="form-control doctor-search-input" 
+              placeholder="Search by doctor name, specialty, or condition (e.g., 'Elena', 'Bypass', 'Joint')..."
+              aria-label="Search doctors"
+            >
+          </div>
+          <div class="select-dropdown-wrapper">
+            <i data-lucide="filter" class="select-icon"></i>
+            <select id="doctorDeptFilter" class="form-control doctor-dept-select" aria-label="Filter by department">
+              <option value="all">All Departments</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Neurology">Neurology</option>
+              <option value="Orthopedics">Orthopedics</option>
+              <option value="Oncology">Oncology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Emergency Care">Emergency Care</option>
+            </select>
+          </div>
+          <button id="resetDoctorSearch" class="btn btn-outline" title="Reset all search filters">
+            <i data-lucide="rotate-ccw" class="icon-sm"></i>
+            <span>Reset</span>
+          </button>
+        </div>
+
+        <!-- Empty State Alert (Hidden by default) -->
+        <div id="noDoctorsFound" class="no-doctors-alert hidden">
+          <div class="empty-icon-wrap">
+            <i data-lucide="user-x" class="icon-lg"></i>
+          </div>
+          <h3>No Matching Specialists Found</h3>
+          <p>We couldn't find any specialist matching your current search criteria. Try modifying your search keywords or resetting the department filter.</p>
+        </div>
+
+        <!-- Doctor Cards Grid -->
+        <div class="doctor-grid">
+          <!-- Doctor 1: Cardiology -->
+          <article class="doctor-card" data-name="Dr. Elena Rostova" data-dept="Cardiology" data-focus="Interventional Cardiology, Heart Failure, Angioplasty, TAVR">
+            <div class="doctor-card-top">
+              <div class="doctor-avatar avatar-teal">
+                <span>ER</span>
+              </div>
+              <div class="doctor-badge-status">
+                <span class="status-dot online"></span> Available Today
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Elena Rostova</h3>
+              <p class="doctor-title">MD, FACC, FSCAI — Senior Interventional Cardiologist</p>
+              <div class="doctor-department-tag">
+                <i data-lucide="heart" class="icon-xs"></i> Cardiology
+              </div>
+              <p class="doctor-focus-text">
+                <strong>Clinical Focus:</strong> Complex coronary angioplasty, transcatheter aortic valves, preventative cardiac care, and acute coronary syndrome.
+              </p>
+              <div class="doctor-metrics">
+                <span class="metric"><i data-lucide="calendar" class="icon-xs"></i> 18+ Yrs Exp</span>
+                <span class="metric"><i data-lucide="star" class="icon-xs star-filled"></i> 4.9 (420+ Reviews)</span>
+              </div>
+            </div>
+            <div class="doctor-card-actions">
+              <button class="btn btn-primary btn-block book-doc-btn" data-doctor="Dr. Elena Rostova" data-department="Cardiology">
+                <i data-lucide="calendar-plus" class="icon-sm"></i>
+                <span>Inquire Slot</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Doctor 2: Neurology -->
+          <article class="doctor-card" data-name="Dr. Marcus Vance" data-dept="Neurology" data-focus="Neurosurgery, Spine Surgery, Brain Tumors, Microvascular Decompression">
+            <div class="doctor-card-top">
+              <div class="doctor-avatar avatar-blue">
+                <span>MV</span>
+              </div>
+              <div class="doctor-badge-status">
+                <span class="status-dot online"></span> In OPD Clinic
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Marcus Vance</h3>
+              <p class="doctor-title">MD, FRCS (Neuro) — Chief of Neurosurgery & Spine</p>
+              <div class="doctor-department-tag">
+                <i data-lucide="brain" class="icon-xs"></i> Neurology
+              </div>
+              <p class="doctor-focus-text">
+                <strong>Clinical Focus:</strong> Minimally invasive spine stabilization, skull base tumors, neuro-endoscopy, and deep brain stimulation.
+              </p>
+              <div class="doctor-metrics">
+                <span class="metric"><i data-lucide="calendar" class="icon-xs"></i> 22+ Yrs Exp</span>
+                <span class="metric"><i data-lucide="star" class="icon-xs star-filled"></i> 4.95 (510+ Reviews)</span>
+              </div>
+            </div>
+            <div class="doctor-card-actions">
+              <button class="btn btn-primary btn-block book-doc-btn" data-doctor="Dr. Marcus Vance" data-department="Neurology">
+                <i data-lucide="calendar-plus" class="icon-sm"></i>
+                <span>Inquire Slot</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Doctor 3: Orthopedics -->
+          <article class="doctor-card" data-name="Dr. Sarah Jenkins" data-dept="Orthopedics" data-focus="Robotic Joint Replacement, Knee Arthroplasty, Sports Arthroscopy, ACL">
+            <div class="doctor-card-top">
+              <div class="doctor-avatar avatar-emerald">
+                <span>SJ</span>
+              </div>
+              <div class="doctor-badge-status">
+                <span class="status-dot online"></span> Accepting New Patients
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Sarah Jenkins</h3>
+              <p class="doctor-title">MS (Ortho), FAAOS — Director of Joint Reconstruction</p>
+              <div class="doctor-department-tag">
+                <i data-lucide="bone" class="icon-xs"></i> Orthopedics
+              </div>
+              <p class="doctor-focus-text">
+                <strong>Clinical Focus:</strong> Mako robotic partial and total knee replacement, revision hip surgery, athletic cartilage repair, and rotator cuff.
+              </p>
+              <div class="doctor-metrics">
+                <span class="metric"><i data-lucide="calendar" class="icon-xs"></i> 15+ Yrs Exp</span>
+                <span class="metric"><i data-lucide="star" class="icon-xs star-filled"></i> 4.88 (340+ Reviews)</span>
+              </div>
+            </div>
+            <div class="doctor-card-actions">
+              <button class="btn btn-primary btn-block book-doc-btn" data-doctor="Dr. Sarah Jenkins" data-department="Orthopedics">
+                <i data-lucide="calendar-plus" class="icon-sm"></i>
+                <span>Inquire Slot</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Doctor 4: Oncology -->
+          <article class="doctor-card" data-name="Dr. Arthur Sterling" data-dept="Oncology" data-focus="Medical Oncology, Targeted Immunotherapy, Breast & Lung Cancer, Precision Genomics">
+            <div class="doctor-card-top">
+              <div class="doctor-avatar avatar-purple">
+                <span>AS</span>
+              </div>
+              <div class="doctor-badge-status">
+                <span class="status-dot online"></span> Tumor Board Lead
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Arthur Sterling</h3>
+              <p class="doctor-title">MD, PhD, ESMO Certified — Lead Medical Oncologist</p>
+              <div class="doctor-department-tag">
+                <i data-lucide="dna" class="icon-xs"></i> Oncology
+              </div>
+              <p class="doctor-focus-text">
+                <strong>Clinical Focus:</strong> Next-generation genomic profiling, checkpoint inhibitor immunotherapy, personalized chemotherapeutic plans, and clinical trials.
+              </p>
+              <div class="doctor-metrics">
+                <span class="metric"><i data-lucide="calendar" class="icon-xs"></i> 19+ Yrs Exp</span>
+                <span class="metric"><i data-lucide="star" class="icon-xs star-filled"></i> 4.92 (380+ Reviews)</span>
+              </div>
+            </div>
+            <div class="doctor-card-actions">
+              <button class="btn btn-primary btn-block book-doc-btn" data-doctor="Dr. Arthur Sterling" data-department="Oncology">
+                <i data-lucide="calendar-plus" class="icon-sm"></i>
+                <span>Inquire Slot</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Doctor 5: Pediatrics -->
+          <article class="doctor-card" data-name="Dr. Priya Nair" data-dept="Pediatrics" data-focus="Neonatology, Pediatric Critical Care, Child Development, Congenital Disorders">
+            <div class="doctor-card-top">
+              <div class="doctor-avatar avatar-amber">
+                <span>PN</span>
+              </div>
+              <div class="doctor-badge-status">
+                <span class="status-dot online"></span> In NICU Rounds
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Priya Nair</h3>
+              <p class="doctor-title">MD, FAAP — Head of Neonatal & Child Health</p>
+              <div class="doctor-department-tag">
+                <i data-lucide="baby" class="icon-xs"></i> Pediatrics
+              </div>
+              <p class="doctor-focus-text">
+                <strong>Clinical Focus:</strong> Premature infant resuscitation, pediatric respiratory distress, neuro-developmental follow-up, and preventive child wellness.
+              </p>
+              <div class="doctor-metrics">
+                <span class="metric"><i data-lucide="calendar" class="icon-xs"></i> 14+ Yrs Exp</span>
+                <span class="metric"><i data-lucide="star" class="icon-xs star-filled"></i> 4.96 (490+ Reviews)</span>
+              </div>
+            </div>
+            <div class="doctor-card-actions">
+              <button class="btn btn-primary btn-block book-doc-btn" data-doctor="Dr. Priya Nair" data-department="Pediatrics">
+                <i data-lucide="calendar-plus" class="icon-sm"></i>
+                <span>Inquire Slot</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Doctor 6: Emergency Care -->
+          <article class="doctor-card" data-name="Dr. Julian Ross" data-dept="Emergency Care" data-focus="Trauma Resuscitation, Acute Toxic Emergency, Sepsis Management, Disaster Care">
+            <div class="doctor-card-top">
+              <div class="doctor-avatar avatar-red">
+                <span>JR</span>
+              </div>
+              <div class="doctor-badge-status">
+                <span class="status-dot red"></span> On Emergency Call
+              </div>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Julian Ross</h3>
+              <p class="doctor-title">MD, FACEP — Director of Emergency & Disaster Medicine</p>
+              <div class="doctor-department-tag">
+                <i data-lucide="siren" class="icon-xs"></i> Emergency Care
+              </div>
+              <p class="doctor-focus-text">
+                <strong>Clinical Focus:</strong> Rapid hemodynamic stabilization, point-of-care emergency ultrasound, severe polytrauma intake, and advanced airway management.
+              </p>
+              <div class="doctor-metrics">
+                <span class="metric"><i data-lucide="calendar" class="icon-xs"></i> 16+ Yrs Exp</span>
+                <span class="metric"><i data-lucide="star" class="icon-xs star-filled"></i> 4.91 (600+ Reviews)</span>
+              </div>
+            </div>
+            <div class="doctor-card-actions">
+              <button class="btn btn-primary btn-block book-doc-btn" data-doctor="Dr. Julian Ross" data-department="Emergency Care">
+                <i data-lucide="calendar-plus" class="icon-sm"></i>
+                <span>Inquire Slot</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content fade-up">
+            <span class="section-tag">About Aurelia Healthcare</span>
+            <h2 class="section-title">Setting the Benchmark in Patient-First Clinical Innovation</h2>
+            <p class="lead-text">
+              Founded with the vision to deliver precision academic medicine within an empathetic environment, Aurelia Multi-Speciality Hospital stands as a premier quaternary referral center.
+            </p>
+            <p>
+              From our 500-bed hospital complex featuring hybrid operating theaters and AI-augmented radiology to our specialized rehabilitation institute, every touchpoint is structured around safety, transparency, and clinical excellence.
+            </p>
+
+            <div class="about-features-grid">
+              <div class="about-feature-box">
+                <div class="feature-icon-badge"><i data-lucide="shield-check"></i></div>
+                <div>
+                  <h4>Global Accreditation</h4>
+                  <p>Certified by Joint Commission International (JCI) and NABH for rigorous safety benchmarks.</p>
+                </div>
+              </div>
+              <div class="about-feature-box">
+                <div class="feature-icon-badge"><i data-lucide="cpu"></i></div>
+                <div>
+                  <h4>Robotic & AI Diagnostics</h4>
+                  <p>Equipped with da Vinci Xi surgical robotics, biplane angiography, and AI pulmonary screening.</p>
+                </div>
+              </div>
+              <div class="about-feature-box">
+                <div class="feature-icon-badge"><i data-lucide="heart-handshake"></i></div>
+                <div>
+                  <h4>Holistic Patient Navigators</h4>
+                  <p>Dedicated clinical liaisons guiding patients and families through admissions, insurance, and recovery.</p>
+                </div>
+              </div>
+              <div class="about-feature-box">
+                <div class="feature-icon-badge"><i data-lucide="globe"></i></div>
+                <div>
+                  <h4>International Patient Desk</h4>
+                  <p>Seamless airport transfers, multilingual translation, visa support, and global remote second opinions.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual-panel fade-up">
+            <div class="hospital-highlights-card">
+              <div class="highlight-stat-banner">
+                <div class="big-number">99.8%</div>
+                <div class="big-label">Surgical Safety Checklist Compliance</div>
+              </div>
+              <div class="highlight-list">
+                <div class="hl-item">
+                  <i data-lucide="bed-double" class="icon-sm text-teal"></i>
+                  <div>
+                    <strong>500+ Super-Specialty Beds</strong>
+                    <span>Including 120 critical care beds, isolation ICUs, and private executive suites.</span>
+                  </div>
+                </div>
+                <div class="hl-item">
+                  <i data-lucide="microscope" class="icon-sm text-teal"></i>
+                  <div>
+                    <strong>NABL Accredited Diagnostics Lab</strong>
+                    <span>Ultra-fast turnaround with 90% of routine testing reported in under 60 minutes.</span>
+                  </div>
+                </div>
+                <div class="hl-item">
+                  <i data-lucide="activity-square" class="icon-sm text-teal"></i>
+                  <div>
+                    <strong>Zero-Infection Protocol</strong>
+                    <span>Laminar airflow theaters with HEPA filtration meeting class 100 sterilization.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-quote">
+                "Our guiding principle is simple: Every patient is treated with the same meticulous care and dignity we would give our own families."
+                <div class="quote-author">— Dr. Alistair Chen, Chief Medical Officer</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Guide & FAQ Accordion Section -->
+    <section id="patient-guide" class="faq-section">
+      <div class="container">
+        <div class="section-header text-center fade-up">
+          <span class="section-tag">Helpful Information</span>
+          <h2 class="section-title">Patient & Visitor Guide</h2>
+          <p class="section-subtitle">
+            Find immediate answers regarding consultations, inpatient admissions, cashless insurance claims, and hospital policies.
+          </p>
+        </div>
+
+        <div class="faq-accordion-container fade-up">
+          <!-- Accordion Item 1 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="accordion-title">How do I schedule an outpatient (OPD) consultation?</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>
+                  You can schedule an appointment by using our online inquiry form below, selecting your desired specialist or medical department. Alternatively, you can call our central appointment desk at <strong>+1 (800) 555-0100</strong> (7:00 AM – 9:00 PM). Walk-in registrations are also accommodated at our central OPD concourse on the Ground Floor.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 2 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="accordion-title">What insurance policies and cashless claim providers are accepted?</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>
+                  Aurelia Hospital is empanelled with over 80 major health insurance providers and Third Party Administrators (TPAs), including BlueCross, UnitedHealth, Cigna, Aetna, Medicare, and leading regional networks. Our dedicated Insurance & TPA Helpdesk operates 24/7 in the main lobby to facilitate pre-authorization and cashless settlement.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 3 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="accordion-title">What should I bring on the day of my consultation or admission?</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>
+                  Please carry:
+                </p>
+                <ul>
+                  <li>Government-issued photo identification (Passport, Driver’s License, or National ID)</li>
+                  <li>Health insurance card or digital policy e-card</li>
+                  <li>All previous medical records, diagnostic imaging films (X-rays, MRI scans), and current medication list</li>
+                  <li>Doctor’s referral letter (if applicable)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 4 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="accordion-title">What are the visiting hours for inpatient wards and ICUs?</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>
+                  To balance patient recovery with family interaction:
+                </p>
+                <ul>
+                  <li><strong>General & Private Rooms:</strong> 10:00 AM – 1:00 PM and 4:30 PM – 8:00 PM daily. One designated attendant pass is issued per room.</li>
+                  <li><strong>Intensive Care Units (ICU / NICU):</strong> 11:30 AM – 12:30 PM and 5:30 PM – 6:30 PM (restricted to 1 visitor at a time to maintain sterile conditions).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 5 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="accordion-title">Does Aurelia provide virtual second opinions and telemedicine?</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>
+                  Yes. Our Tele-Health portal allows domestic and international patients to securely upload DICOM imaging and lab reports for comprehensive review by our multi-specialty tumor boards and department chairs via high-definition encrypted video conference.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 6 -->
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span class="accordion-title">What emergency services are available 24/7?</span>
+              <span class="accordion-icon"><i data-lucide="chevron-down"></i></span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                <p>
+                  Our Emergency Department is fully staffed 24/7/365 with trauma surgeons, emergency medicine specialists, acute stroke teams, interventional cardiologists (for immediate heart attack catheterization), blood bank services, and advanced imaging. Call <strong>+1 (800) 555-0199</strong> for immediate response.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Inquiry Form Section -->
+    <section id="appointment" class="appointment-section">
+      <div class="container">
+        <div class="appointment-card-wrapper fade-up">
+          <div class="appointment-info-col">
+            <span class="section-tag light">Patient Intake</span>
+            <h2 class="appointment-col-title">Request a Consultation</h2>
+            <p class="appointment-col-desc">
+              Complete the inquiry form to request a consultation with our specialists. Our clinical scheduling coordinators will review availability and confirm your slot via SMS and email.
+            </p>
+
+            <div class="appointment-benefits">
+              <div class="benefit-row">
+                <div class="benefit-icon"><i data-lucide="clock"></i></div>
+                <div>
+                  <strong>Rapid Response Confirmation</strong>
+                  <span>Confirmed within 2 business hours</span>
+                </div>
+              </div>
+              <div class="benefit-row">
+                <div class="benefit-icon"><i data-lucide="user-check"></i></div>
+                <div>
+                  <strong>Direct Specialist Matching</strong>
+                  <span>Matched to the clinical board appropriate for your symptoms</span>
+                </div>
+              </div>
+              <div class="benefit-row">
+                <div class="benefit-icon"><i data-lucide="shield"></i></div>
+                <div>
+                  <strong>HIPAA-Compliant & Confidential</strong>
+                  <span>Your clinical information remains protected under strict healthcare privacy standards</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="direct-call-box">
+              <div class="call-icon"><i data-lucide="headphones"></i></div>
+              <div>
+                <span class="call-sub">Prefer speaking with a coordinator?</span>
+                <span class="call-main">+1 (800) 555-0100</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="appointment-form-col">
+            <!-- The Form -->
+            <form id="appointmentForm" class="appointment-form" novalidate>
+              <h3 class="form-title">Consultation Booking Details</h3>
+              <p class="form-subtitle">Fields marked with an asterisk (<span class="required">*</span>) are mandatory.</p>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="patientName" class="form-label">Full Patient Name <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="patientName" class="form-control" placeholder="e.g., Jane Doe" required>
+                  </div>
+                  <span class="error-msg" id="error-patientName"></span>
+                </div>
+
+                <div class="form-group col-half">
+                  <label for="patientPhone" class="form-label">Contact Phone Number <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i data-lucide="phone" class="input-icon"></i>
+                    <input type="tel" id="patientPhone" class="form-control" placeholder="+1 (555) 012-3456" required>
+                  </div>
+                  <span class="error-msg" id="error-patientPhone"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="patientEmail" class="form-label">Email Address <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="patientEmail" class="form-control" placeholder="jane.doe@example.com" required>
+                  </div>
+                  <span class="error-msg" id="error-patientEmail"></span>
+                </div>
+
+                <div class="form-group col-half">
+                  <label for="preferredDate" class="form-label">Preferred Date <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i data-lucide="calendar" class="input-icon"></i>
+                    <input type="date" id="preferredDate" class="form-control" required>
+                  </div>
+                  <span class="error-msg" id="error-preferredDate"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="departmentSelect" class="form-label">Medical Department <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i data-lucide="stethoscope" class="input-icon"></i>
+                    <select id="departmentSelect" class="form-control" required>
+                      <option value="">-- Choose a Department --</option>
+                      <option value="Cardiology">Cardiology</option>
+                      <option value="Neurology">Neurology</option>
+                      <option value="Orthopedics">Orthopedics</option>
+                      <option value="Oncology">Oncology</option>
+                      <option value="Pediatrics">Pediatrics</option>
+                      <option value="Emergency Care">Emergency Care</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="error-departmentSelect"></span>
+                </div>
+
+                <div class="form-group col-half">
+                  <label for="doctorSelect" class="form-label">Specific Specialist (Optional)</label>
+                  <div class="input-with-icon">
+                    <i data-lucide="user-check" class="input-icon"></i>
+                    <select id="doctorSelect" class="form-control">
+                      <option value="Any Available Specialist">Any Available Specialist</option>
+                      <optgroup label="Cardiology">
+                        <option value="Dr. Elena Rostova">Dr. Elena Rostova (Interventional Cardiology)</option>
+                      </optgroup>
+                      <optgroup label="Neurology">
+                        <option value="Dr. Marcus Vance">Dr. Marcus Vance (Neurosurgery & Spine)</option>
+                      </optgroup>
+                      <optgroup label="Orthopedics">
+                        <option value="Dr. Sarah Jenkins">Dr. Sarah Jenkins (Robotic Joint Reconstruction)</option>
+                      </optgroup>
+                      <optgroup label="Oncology">
+                        <option value="Dr. Arthur Sterling">Dr. Arthur Sterling (Medical Oncology)</option>
+                      </optgroup>
+                      <optgroup label="Pediatrics">
+                        <option value="Dr. Priya Nair">Dr. Priya Nair (Neonatology & Pediatrics)</option>
+                      </optgroup>
+                      <optgroup label="Emergency & Trauma">
+                        <option value="Dr. Julian Ross">Dr. Julian Ross (Trauma & Critical Care)</option>
+                      </optgroup>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label" for="consentCheck">
+                  <input type="checkbox" id="consentCheck" class="form-checkbox">
+                  <span class="checkbox-custom"></span>
+                  <span class="checkbox-text">
+                    I acknowledge this is a static frontend demo interface and agree to submit patient consultation details for clinical review. <span class="required">*</span>
+                  </span>
+                </label>
+                <span class="error-msg" id="error-consentCheck"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block shadow-teal">
+                <i data-lucide="send" class="icon-sm"></i>
+                <span>Submit Appointment Request</span>
+              </button>
+            </form>
+
+            <!-- Success Card (Shown upon successful client-side validation) -->
+            <div id="appointmentSuccess" class="appointment-success-card hidden" role="alert">
+              <div class="success-icon-wrap">
+                <i data-lucide="check-circle" class="icon-xl"></i>
+              </div>
+              <h3 class="success-title">Inquiry Submitted Successfully</h3>
+              <p id="successSummaryText" class="success-summary">
+                Thank you. Your consultation inquiry has been recorded.
+              </p>
+              <div class="success-details-box">
+                <div class="success-detail-item">
+                  <i data-lucide="hash" class="icon-xs"></i>
+                  <span>Demo Tracking ID: <strong>AUR-2026-8941</strong></span>
+                </div>
+                <div class="success-detail-item">
+                  <i data-lucide="bell" class="icon-xs"></i>
+                  <span>Status: <strong>Provisionally Validated (Client Demo)</strong></span>
+                </div>
+              </div>
+              <button id="resetFormBtn" class="btn btn-secondary">
+                <i data-lucide="plus" class="icon-sm"></i>
+                <span>Submit Another Inquiry</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Emergency Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header text-center fade-up">
+          <span class="section-tag">Locate & Reach Us</span>
+          <h2 class="section-title">Emergency Access & Contact Information</h2>
+          <p class="section-subtitle">
+            Strategically located near major transit routes with a dedicated 24/7 helipad and trauma resuscitation entrance.
+          </p>
+        </div>
+
+        <div class="contact-cards-grid fade-up">
+          <div class="contact-info-card emergency-card">
+            <div class="card-icon-round red">
+              <i data-lucide="phone-incoming"></i>
+            </div>
+            <h3>Emergency Trauma & Ambulance</h3>
+            <p class="card-highlight-number">+1 (800) 555-0199</p>
+            <p class="card-subtext">Immediate ambulance dispatch with paramedic resuscitation team.</p>
+            <span class="badge badge-emergency">24 Hours / 7 Days</span>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="card-icon-round teal">
+              <i data-lucide="calendar"></i>
+            </div>
+            <h3>OPD Appointments Desk</h3>
+            <p class="card-highlight-number">+1 (800) 555-0100</p>
+            <p class="card-subtext">Monday to Saturday: 7:30 AM – 8:30 PM<br>Sunday: 9:00 AM – 2:00 PM</p>
+            <a href="#appointment" class="card-action-link">Book Online &rarr;</a>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="card-icon-round blue">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <h3>Hospital Campus Address</h3>
+            <p class="card-address">
+              Aurelia Multi-Speciality Medical Campus<br>
+              742 Evergreen Medical Blvd, Suite 100<br>
+              Metro City, MC 98012
+            </p>
+            <p class="card-subtext">Free underground parking & valet for patients.</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="card-icon-round purple">
+              <i data-lucide="mail"></i>
+            </div>
+            <h3>General & Corporate Inquiries</h3>
+            <p class="card-address">
+              info@aureliahospital.org<br>
+              international@aureliahospital.org<br>
+              careers@aureliahospital.org
+            </p>
+            <p class="card-subtext">Response typically within 24 business hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <div class="footer-brand">
+            <div class="brand-symbol">
+              <i data-lucide="cross" class="brand-icon"></i>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title text-white">AURELIA</span>
+              <span class="brand-subtitle">Multi-Speciality Hospital</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            A state-of-the-art quaternary healthcare institution committed to transforming patient recovery through cutting-edge medical science, precision surgery, and humanitarian care.
+          </p>
+          <div class="accreditations-badges">
+            <span class="acc-badge">JCI Accredited</span>
+            <span class="acc-badge">NABH Certified</span>
+            <span class="acc-badge">ISO 9001:2015</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Specialty Centers</h4>
+          <ul class="footer-links">
+            <li><a href="#departments">Cardiology & Vascular</a></li>
+            <li><a href="#departments">Neurology & Neurosurgery</a></li>
+            <li><a href="#departments">Robotic Orthopedics</a></li>
+            <li><a href="#departments">Comprehensive Oncology</a></li>
+            <li><a href="#departments">Pediatrics & Neonatal Care</a></li>
+            <li><a href="#departments">Emergency Trauma Resuscitation</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#doctors">Find a Specialist</a></li>
+            <li><a href="#about">About Our Infrastructure</a></li>
+            <li><a href="#patient-guide">Patient & Visitor Guide</a></li>
+            <li><a href="#appointment">Book Consultation</a></li>
+            <li><a href="#contact">Emergency Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Emergency & Hours</h4>
+          <div class="emergency-footer-banner">
+            <div class="em-title"><i data-lucide="siren" class="icon-xs"></i> 24/7 Acute Trauma Bay</div>
+            <div class="em-phone">+1 (800) 555-0199</div>
+            <p class="em-note">Emergency department open 24 hours every day including public holidays.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aurelia Multi-Speciality Hospital. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <span>Privacy Policy</span>
+          <span>Terms of Clinical Care</span>
+          <span>Patient Rights & Responsibilities</span>
+          <span>Static Frontend Demo</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Scroll back to top" title="Scroll to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- JavaScript Controller -->
+  <script src="script.js"></script>
+</body>
+</html>
